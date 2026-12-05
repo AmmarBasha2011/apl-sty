@@ -1,0 +1,20 @@
+{
+  "name": "sty",
+  "package": "sty",
+  "version": "1.0.0",
+  "title": "مكتبة sty — مكتبة sty للغة APL للغة APL",
+  "description": "مكتبة sty للغة APL. كلمات عربية للغة APL تلف حزمة sty.",
+  "entry": "sty_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sty"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sty"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sty"
+}
