@@ -3,7 +3,7 @@
  "package": "sty",
  "version": "1.0.0",
  "title": "مكتبة sty للغة APL",
- "description": "مكتبة sty للغة APL. كلمات عربية للغة APL تلف حزمة sty.",
+ "description": "تنسيق النصوص في الطرفية بأسماء عربية: الألوان والتسجيل.",
  "entry": "sty_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
